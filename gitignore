@@ -1,0 +1,23 @@
+# MAPDL scratch files (solver working directory)
+model/mapdl_work/
+*.rst
+*.db
+*.esav
+*.full
+*.emat
+*.err
+*.log
+*.lock
+*.page
+*.mntr
+*.out
+
+# Workbench project files (large, not needed to reproduce the study)
+*.wbpj
+*_files/
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.spyproject/
